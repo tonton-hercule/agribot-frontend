@@ -2,7 +2,7 @@
     <div class="messages" style="max-height: 300px; overflow-y: auto;">
         <div v-for="(msg, index) in chatMessages" :key="index"
             :class="['message', msg.isUser ? 'user-message' : 'bot-message']">
-            <h5>{{ msg.isUser ? "Moi" : "ChatBot" }}</h5>
+            <h6>{{ msg.isUser ? "Moi" : "ChatBot" }}</h6>
             <div v-if="msg.type === 'text'" class="message-content" v-html="msg.content">
             </div>
             <div v-if="msg.type === 'audio'" class="audio-content">
@@ -78,6 +78,7 @@ export default {
 
                     // Remplacer les ** par des balises <strong> pour mettre en gras
                     //let text = response.data.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+                    //console.log(response)
 
                     this.chatMessages.push({ type: 'text', content: response.data.answer, isUser: false });
                 } catch (error) {

@@ -1,4 +1,3 @@
-<!-- src/components/LanguageSelector.vue -->
 <template>
     <div class="language-selector text-center">
       <h3>Langues disponibles:</h3>

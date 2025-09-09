@@ -1,4 +1,3 @@
-<!-- src/components/ChatBox.vue -->
 <template>
   <div class="chat-box card">
     <div class="card-body">
