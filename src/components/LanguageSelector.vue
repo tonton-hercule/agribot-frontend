@@ -28,7 +28,7 @@
         selectedLanguage: null,
         languages: [
           { code: 'fr', name: 'Français' },
-          { code: 'en', name: 'Englais' },
+          { code: 'en', name: 'Anglais' },
           { code: 'yo', name: 'Yoruba' },
           //{ code: 'fon', name: 'Fon' },
         ]

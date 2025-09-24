@@ -151,7 +151,7 @@ export default {
             formData.append('file', this.audioBlob, 'audio.wav');
             formData.append('lang', this.languageValue);
             formData.append('question', "");
-            console.log(this.audioBlob)
+            //console.log(this.audioBlob)
 
             try {
                 const response = await ChatService.store(formData);
